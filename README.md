@@ -19,6 +19,70 @@
 | 260928 M | 2.6, 8, 10 | 
 | 261007 W | 2.18, 22, 29, 30 | 
 
+## day 35 | 2611116 M
+
+We finished our discussion of a fuel cell today after looking at the electrolysis reaction and then thinking about it reversing. We also looked at a lead-acid battery reaction and talked through the enthalpy and gibb's free energy and what that meant for the Work that can be done with this battery reaction and what that means for the voltage available.
+
+## day 34 | 261113 F
+
+
+
+## day 33 | 261111 W
+
+
+
+## day 32 | 261109 M
+
+
+
+## day 31 | 261106 F
+
+
+
+## day 30 | 261104 W
+
+
+
+## day 29 | 261102 M
+
+
+
+## day 28 | 261030 F
+
+Today, we came back right into the middle of an argument about *paramagnetism* and how to see it changing as temperature changes, and how to 
+
+## day 27 | 261028 W
+
+
+
+## day 26 | 261026 M
+
+
+
+## day 25 | 261023 F
+
+
+
+## day 24 | 261021 W
+
+
+
+## day 23 | 261019 M
+
+
+
+## day 22 | 261016 F
+
+You will work on your own today on the homework since I am out of town at a wedding.
+
+## day 21 | 261014 W
+
+We are back for one day after Fall Break, but today we will discuss
+
+## day 20 | 261009 F
+
+
+
 ## day 19 | 261007 W
 
 Today we will begin another very large argument, looking at the multiplicity of an ideal gas, and working forward to look at the entropy of an ideal gas. This is a very large task in the way we have understood multiplicity as the number of ways of arranging the energy in a material. So far we have only dealt with Einstein solids, the atoms of which don't move around. Now we have a gas, where not only do the atoms move around, but also have different levels of energy. So, we need to spend a little bit of time understanding some very basic quantum mechanics, and we also need to understand that this way of doing things, although a bit contrived feeling, has a lot of good machinery in it for us to learn from. 
@@ -167,5 +231,5 @@ Check out this website: https://manytinythings.github.io/
 
     [NbConvertApp] Converting notebook README.ipynb to markdown
     [NbConvertApp] Support files will be in README_files/
-    [NbConvertApp] Writing 10670 bytes to README.md
+    [NbConvertApp] Writing 14475 bytes to README.md
 
